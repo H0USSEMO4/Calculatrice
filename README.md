@@ -41,10 +41,10 @@ Calculatrice/
 
 Make sure GCC is installed on your computer.
 
-1. Clone the repository: https://github.com/H0USSEMO4/Calculatrice.git 
+1. Clone the repository: 
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/H0USSEMO4/Calculatrice.git
 ```
 
 2. Open the project folder.

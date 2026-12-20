@@ -8,6 +8,7 @@ int main() {
     int choix;
 
     while (1) {
+        printf("Welcome to my calculator!\n");
 
         printf("\n===== CALCULATRICE =====\n");
 

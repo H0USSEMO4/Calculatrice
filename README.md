@@ -87,4 +87,4 @@ This project helped develop practical skills in:
 
 ## 📄 License
 
-This project was created for educational purposes.
+A mini-project combining C programming, Git version control, and GitHub project management.
